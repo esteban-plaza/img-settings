@@ -32,7 +32,7 @@ jobs:
 
       # aqtinstall (used by install-qt-action) does not support the runner's
       # default Python yet.
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
 
@@ -131,7 +131,7 @@ jobs:
 
       # aqtinstall (used by install-qt-action) does not support the runner's
       # default Python yet.
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
 
